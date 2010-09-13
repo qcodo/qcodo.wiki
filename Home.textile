@@ -1,1 +1,1 @@
-Welcome to the qcodo wiki!
+All information for Qcodo, including documentation, forums, bug tracking, and the wiki, are hosted at the project's main website at http://www.qcodo.com/
