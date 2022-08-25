@@ -6,3 +6,7 @@ Metalang99,
 Carbon and C++,
 Boost preprocessor,
 Chaos-pp.
+
+https://en.m.wikipedia.org/wiki/Metaprogramming
+
+external links
